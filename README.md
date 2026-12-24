@@ -64,3 +64,5 @@ Columns of the hourly files: `month`, `day`, `hour`, `GHI_Wm2`, `PSolar_kW` (PV 
 
 - Weather: NASA Prediction Of Worldwide Energy Resources (POWER), https://power.larc.nasa.gov/
 - Stack voltage model and measured curve: Liso et al. (2018), Energies, https://doi.org/10.3390/en11123273
+
+Note on the auxiliary-load files: the auxiliary-load values in the paper come from full plant re-runs (data files with AUX in the name), in which the controller supplies the load. The files analysis/item2_aux_fixed_sweep.csv, item2_aux_breakeven.csv and item2_aux_proportional.csv are an earlier rough check that subtracts the load from a finished run without re-running the controller. This pushes the battery-fed stack below its minimum load, so their large losses are artefacts. They are not used in the paper.
