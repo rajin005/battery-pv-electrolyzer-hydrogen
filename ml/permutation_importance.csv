@@ -1,0 +1,31 @@
+model,input,horizon_h,rmse_increase_kg
+Transformer,past H2,1,0.25502859242260456
+Transformer,past H2,24,0.17559398794546724
+Transformer,sunlight (GHI),1,0.3654472459107637
+Transformer,sunlight (GHI),24,0.13331599882803857
+Transformer,battery SOC,1,0.07414630802813918
+Transformer,battery SOC,24,0.020809338608523832
+Transformer,hour of day,1,0.12346255085431039
+Transformer,hour of day,24,0.036248758844158145
+Transformer,day of year,1,-0.00014669843061199117
+Transformer,day of year,24,0.0001083131140012461
+Ridge,past H2,1,0.46696767397224903
+Ridge,past H2,24,0.3779878504574299
+Ridge,sunlight (GHI),1,0.577641049399972
+Ridge,sunlight (GHI),24,0.8019233401864767
+Ridge,battery SOC,1,0.17696577729657292
+Ridge,battery SOC,24,0.360589100047946
+Ridge,hour of day,1,0.07409663964062929
+Ridge,hour of day,24,0.03243961470434442
+Ridge,day of year,1,0.00015124343372008298
+Ridge,day of year,24,-9.299516671035235e-05
+Random forest,past H2,1,0.23818487767078841
+Random forest,past H2,24,0.052239306981048186
+Random forest,sunlight (GHI),1,0.17406102329693612
+Random forest,sunlight (GHI),24,0.0789546233936285
+Random forest,battery SOC,1,0.05043293444941115
+Random forest,battery SOC,24,0.0008642619302348855
+Random forest,hour of day,1,0.34957180539680766
+Random forest,hour of day,24,0.22030043282092487
+Random forest,day of year,1,0.00027064252206150945
+Random forest,day of year,24,0.00033767233728942834

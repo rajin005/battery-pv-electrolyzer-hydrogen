@@ -1,0 +1,19 @@
+{
+ "lookback_h": 48,
+ "horizon_h": 24,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "test_months": [
+  5,
+  7,
+  9,
+  11
+ ],
+ "torch": "2.16.0+cu132",
+ "total_seconds": 1371
+}

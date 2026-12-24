@@ -1,0 +1,5 @@
+rating_kW,extra_H2_kg,gain_pct,from_more_energy_kg,from_efficiency_kg,share_energy_pct,share_efficiency_pct,PV_only_kWh_per_kg,battery_kWh_per_kg
+60,2593.1,64.7,2448.0,145.0,94,6,47.67,46.62
+80,2000.0,40.8,1731.4,268.6,87,13,47.47,45.62
+100,1424.8,25.3,1037.4,387.4,73,27,47.23,44.63
+140,562.8,8.6,11.8,551.0,2,98,46.52,42.92

@@ -1,0 +1,9 @@
+model,params,epochs,seconds,architecture,training
+GRU,8977.5,23.8,20.4,"1 layer, 47 units, linear output of 24 hours","Adam 0.003, batch 128, gradient clip 1, max 60 epochs, patience 8, 5 seeds"
+LSTM,8744.0,24.2,10.7,"1 layer, 40 units, linear output of 24 hours","Adam 0.003, batch 128, gradient clip 1, max 60 epochs, patience 8, 5 seeds"
+Transformer,8536.0,24.0,30.1,"1 encoder layer, width 32, 2 heads, feed-forward 48, dropout 0.1, sinusoidal positions, last time step to 24 outputs","Adam 0.003, batch 128, gradient clip 1, max 60 epochs, patience 8, 5 seeds"
+Persistence,,,,last value repeated,
+Same hour yesterday,,,,value 24 h earlier,
+Ridge,,,,alpha 1.0 on the flattened 48 h x 7 inputs,
+Random forest,,,,"60 trees, min leaf 5, max features 0.33",
+SARIMA,,,,"order (2,0,1)x(1,1,1,24), past H2 only",

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+saved_models/
+ml/weights/
+analysis/ckpt_*.pkl
+matlab/GH_rebuild/*.slx
+matlab/GH_rebuild/*.slxc
+matlab/GH_rebuild/slprj/
+matlab/GH_rebuild/GreenHydrogen*
+matlab/GH_rebuild/simlogNeedsUpdate.m
+matlab/GH_rebuild/runs/
+matlab/GH_rebuild/step1*/
+matlab/GH_rebuild/*.mat
+matlab/GH_rebuild/CHANGELOG.txt
